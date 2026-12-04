@@ -1,0 +1,671 @@
+@media(min-width:768px){.split{grid-template-columns:1fr 1fr;gap:4rem}.split.flip .arch{order:2}}
+@media(max-width:900px){
+.nav-toggle{display:block}
+.nav-links{position:fixed;inset:72px 0 auto 0;background:var(--forest);flex-direction:column;gap:0;padding:1rem 4%;max-height:0;overflow:hidden;opacity:0;transition:.4s var(--ease)}
+.nav-open .nav-links{max-height:80vh;opacity:1}
+.nav-links a{display:block;padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.scroll-cue,.arrows{display:none}
+.hero-cta .btn{flex:1 1 100%}}
+@media(max-width:430px){.float{width:48px;height:48px}.hero-content h1{max-width:12ch}}
+/* =========================================
+   LE SITARA - RIGHT CENTER FLOATING HERO
+========================================= */
+
+.hero-content {
+    position: absolute !important;
+    inset: 0;
+    z-index: 5;
+
+    display: flex;
+    align-items: center !important;
+    justify-content: flex-end !important;
+
+    padding-top: 75px;
+    padding-bottom: 30px;
+}
+
+/* GLASS CONTAINER POSITION */
+
+.hero-glass-card {
+
+    width: min(650px, 48%);
+
+    margin-left: auto !important;
+    margin-right: 7% !important;
+
+    position: relative;
+
+    transform: translateY(0);
+
+    animation: heroFloating 5s ease-in-out infinite;
+
+}
+
+/* FLOATING ANIMATION */
+
+@keyframes heroFloating {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .hero-glass-card {
+
+        width: min(600px, 65%);
+
+        margin-right: 4% !important;
+
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .hero-content {
+
+        justify-content: center !important;
+        align-items: center !important;
+
+        padding-top: 75px;
+
+    }
+
+    .hero-glass-card {
+
+        width: 92%;
+
+        margin: 0 auto !important;
+
+        animation: none;
+
+    }
+
+}
+
+/* REDUCE MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-glass-card {
+        animation: none;
+    }
+
+}
+
+/* ==========================================
+   LE SITARA - CENTER FLOATING GLASS HERO
+========================================== */
+
+.hero-content {
+
+    position: absolute !important;
+
+    top: 250px !important;
+    bottom: 100px !important;
+
+    left: 30% !important;
+    right: auto !important;
+
+    width: 92% !important;
+
+    transform: translateX(-50%);
+
+    display: flex !important;
+
+    align-items: center !important;
+  justify-content: flex-start !important;
+
+    padding: 0 !important;
+
+    z-index: 5;
+
+}
+
+/* GLASS CONTAINER */
+
+.hero-glass-card {
+
+    position: relative;
+
+    width: min(650px, 90%);
+
+    margin: 0 auto !important;
+
+    padding: 38px 48px;
+
+    background: rgba(28, 43, 33, 0.48);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(245, 240, 229, 0.42);
+
+    border-radius: 36px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.25),
+        inset 0 1px 1px rgba(255,255,255,0.18);
+
+    animation: sitaraGlassFloat 5s ease-in-out infinite;
+
+}
+
+/* FLOATING EFFECT */
+
+@keyframes sitaraGlassFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+/* KEEP CONTENT ABOVE GLASS */
+
+.hero-glass-card > * {
+
+    position: relative;
+    z-index: 2;
+
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .hero-content {
+
+        top: 85px !important;
+        bottom: 95px !important;
+
+    }
+
+    .hero-glass-card {
+
+        width: min(600px, 94%);
+        padding: 32px;
+
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .hero-content {
+
+        top: 80px !important;
+        bottom: 100px !important;
+
+        width: 94% !important;
+
+    }
+
+    .hero-glass-card {
+
+        width: 100%;
+
+        padding: 28px 22px;
+
+        border-radius: 25px;
+
+        animation-duration: 6s;
+
+    }
+
+    .hero-glass-card h1 {
+
+        font-size: clamp(2.1rem, 8vw, 3rem);
+
+    }
+
+    .hero-glass-card .hero-cta {
+
+        flex-direction: column;
+
+    }
+
+    .hero-glass-card .btn {
+
+        width: 100%;
+
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-glass-card {
+        animation: none;
+    }
+
+}
+
+/* ==========================================
+   LE SITARA - MOBILE HERO OPTIMIZATION
+========================================== */
+
+@media (max-width: 600px) {
+
+    /* HERO SECTION */
+
+    .hero {
+        width: 100%;
+        min-height: 680px;
+        height: 100svh;
+        overflow: hidden;
+    }
+
+    /* RESET DESKTOP POSITIONING */
+
+    .hero-content {
+        position: absolute !important;
+
+        top: 85px !important;
+        bottom: 105px !important;
+
+        left: 0 !important;
+        right: 0 !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin: 0 !important;
+        padding: 0 16px !important;
+
+        transform: none !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        box-sizing: border-box;
+
+        z-index: 5;
+    }
+
+    /* GLASS CONTAINER */
+
+    .hero-glass-card {
+
+        width: 100% !important;
+        max-width: 430px;
+
+        margin: 0 auto !important;
+
+        padding: 28px 22px !important;
+
+        box-sizing: border-box;
+
+        border-radius: 24px;
+
+        background: rgba(28, 43, 33, 0.22);
+
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        border: 1px solid rgba(245, 240, 229, 0.3);
+
+        animation: none;
+
+    }
+
+    /* HEADING */
+
+    .hero-glass-card h1 {
+
+        font-size: clamp(30px, 8vw, 42px) !important;
+
+        line-height: 1.12;
+
+        letter-spacing: -0.04em;
+
+        max-width: 100%;
+
+        margin-bottom: 16px;
+
+    }
+
+    /* DIVIDER */
+
+    .hero-divider {
+
+        margin: 16px 0;
+
+        gap: 10px;
+
+    }
+
+    .hero-divider i {
+        font-size: 22px;
+    }
+
+    /* DESCRIPTION */
+
+    .hero-glass-card .hero-sub {
+
+        font-size: 15px !important;
+
+        line-height: 1.7;
+
+        margin-bottom: 20px;
+
+    }
+
+    /* BUTTONS */
+
+    .hero-glass-card .hero-cta {
+
+        display: flex;
+
+        flex-direction: column !important;
+
+        width: 100%;
+
+        gap: 12px;
+
+    }
+
+    .hero-glass-card .btn {
+
+        width: 100% !important;
+
+        min-height: 48px;
+
+        padding: 13px 16px;
+
+        font-size: 14px;
+
+        justify-content: center;
+
+    }
+
+    /* SLIDER DOTS */
+
+    .slider-ui {
+
+        bottom: 15px;
+
+    }
+
+    .slider-ui .container {
+
+        width: 90%;
+
+    }
+
+    .dot {
+
+        width: 12px;
+        height: 19px;
+
+    }
+
+    .dot[aria-current=true] {
+        height: 25px;
+    }
+
+    /* SLIDER ARROWS */
+
+    .arrow {
+
+        width: 38px;
+        height: 38px;
+
+    }
+
+    /* SCROLL INDICATOR */
+
+    .scroll-cue {
+        display: none;
+    }
+
+}
+
+
+/* SMALL MOBILE DEVICES */
+
+@media (max-width: 380px) {
+
+    .hero-glass-card {
+
+        padding: 23px 18px !important;
+
+    }
+
+    .hero-glass-card h1 {
+
+        font-size: 30px !important;
+
+    }
+
+    .hero-glass-card .hero-sub {
+
+        font-size: 14px !important;
+
+    }
+
+}
+
+/* MOBILE - SMALLER GLASS CONTAINER */
+
+@media (max-width: 600px) {
+
+    .hero-glass-card {
+        width: 88% !important;
+        max-width: 360px;
+
+        padding: 22px 18px !important;
+
+        border-radius: 20px;
+    }
+
+    .hero-glass-card h1 {
+        font-size: 30px !important;
+        line-height: 1.1;
+        margin-bottom: 12px;
+    }
+
+    .hero-divider {
+        margin: 12px 0;
+    }
+
+    .hero-glass-card .hero-sub {
+        font-size: 14px !important;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+    .hero-glass-card .hero-cta {
+        gap: 9px;
+    }
+
+    .hero-glass-card .btn {
+        min-height: 43px;
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+}
+
+
+/* =================================
+   HERO SECTION – DESKTOP FIX
+================================= */
+
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 80px 7% 90px !important;
+    box-sizing: border-box;
+}
+
+.hero-glass-card {
+    width: min(670px, 90%);
+    height: auto !important;
+    min-height: unset !important;
+    max-height: none !important;
+
+    padding: 38px 50px !important;
+    margin: 0 !important;
+
+    box-sizing: border-box;
+    overflow: visible !important;
+
+    background: rgba(28, 43, 33, 0.22);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+
+    border: 1px solid rgba(245, 240, 229, 0.28);
+    border-radius: 30px;
+}
+
+.hero-glass-card h1 {
+    font-size: clamp(42px, 4.2vw, 70px) !important;
+    line-height: 1.08 !important;
+    margin-bottom: 15px !important;
+}
+
+.hero-divider {
+    margin: 16px 0 !important;
+}
+
+.hero-glass-card .hero-sub {
+    font-size: 17px;
+    line-height: 1.65;
+    margin-bottom: 22px !important;
+}
+
+.hero-glass-card .hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.hero-glass-card .btn {
+    min-height: 48px;
+    padding: 13px 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =================================
+   HERO SECTION – MOBILE FIX
+================================= */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 700px;
+        height: 100svh;
+    }
+
+    .hero-content {
+        top: 80px !important;
+        bottom: 95px !important;
+        left: 0 !important;
+        right: 0 !important;
+
+        width: 100% !important;
+        padding: 15px !important;
+        margin: 0 !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .hero-glass-card {
+        width: 90% !important;
+        max-width: 380px;
+
+        height: auto !important;
+        max-height: none !important;
+
+        padding: 25px 20px !important;
+        margin: 0 auto !important;
+
+        border-radius: 22px;
+        overflow: visible !important;
+
+        background: rgba(28, 43, 33, 0.35);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+    }
+
+    .hero-glass-card h1 {
+        font-size: clamp(30px, 8vw, 40px) !important;
+        line-height: 1.12 !important;
+        margin-bottom: 12px !important;
+    }
+
+    .hero-divider {
+        margin: 13px 0 !important;
+    }
+
+    .hero-glass-card .hero-sub {
+        font-size: 14px !important;
+        line-height: 1.6;
+        margin-bottom: 17px !important;
+    }
+
+    .hero-glass-card .hero-cta {
+        flex-direction: column !important;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .hero-glass-card .btn {
+        width: 100% !important;
+        min-height: 44px;
+        box-sizing: border-box;
+    }
+
+    .slider-ui {
+        bottom: 15px;
+    }
+
+    .scroll-cue {
+        display: none;
+    }
+}
+/* Move hero glass card upward */
+.hero-glass-card {
+    position: relative !important;
+    top: -70px !important;
+}
