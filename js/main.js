@@ -1,7 +1,7 @@
 /* Shared site config + header/footer/floating buttons. Edit values here until admin settings load from Supabase. */
 window.SITARA = {
   name: 'Le Sitara', tagline: 'The Heritage Courtyard Homestay',
-  whatsapp: '918015357698', phoneDisplay: '+91 8015357698', landline: '04652 324611',
+  whatsapp: '918428547800', phoneDisplay: '+91 8428547800', landline: '04652 324611',
   email: 'hotellesitara@gmail.com', instagram: '#', // TODO: set official Instagram URL
   waMessage: 'Hello Le Sitara, I would like to know more about your rooms and booking availability.'
 };
@@ -48,7 +48,7 @@ window.SITARA = {
   if (footer) footer.innerHTML = `<div class="container"><div class="footer-grid">
     <div><h3>Le Sitara</h3><p>A heritage courtyard homestay in Kanyakumari, Tamil Nadu — traditional hospitality, greenery and quiet.</p></div>
     <div><h3>Explore</h3><ul>${links.map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join('')}<li><a href="booking.html">Booking</a></li></ul></div>
-    <div><h3>Contact</h3><ul><li><a href="tel:+918015357698">${S.phoneDisplay}</a></li><li><a href="tel:04652324611">${S.landline}</a></li><li><a href="mailto:${S.email}">${S.email}</a></li><li>Kanyakumari, Tamil Nadu, India</li></ul></div>
+    <div><h3>Contact</h3><ul><li><a href="tel:+918428547800">${S.phoneDisplay}</a></li><li><a href="tel:04652324611">${S.landline}</a></li><li><a href="mailto:${S.email}">${S.email}</a></li><li>Kanyakumari, Tamil Nadu, India</li></ul></div>
     <div><h3>Follow</h3><ul><li><a href="${S.instagram}" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://wa.me/${S.whatsapp}" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
     </div><p class="copy">© ${new Date().getFullYear()} Le Sitara – The Heritage Courtyard Homestay. All rights reserved.</p></div>`;
   const floats = document.createElement('div'); floats.className = 'floats';
