@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact Le Sitara | Homestay in Kanyakumari</title><meta name="description" content="Call, email or WhatsApp Le Sitara, a heritage courtyard homestay in Kanyakumari."><link rel="canonical" href="https://www.example.com/contact.html">
+<meta property="og:title" content="Contact Le Sitara | Homestay in Kanyakumari"><meta property="og:description" content="Call, email or WhatsApp Le Sitara, a heritage courtyard homestay in Kanyakumari."><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body><header class="site-header solid" id="site-header"></header><main>
+<section class="page-hero"><div class="container"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / Contact Us</nav><h1>Contact Us</h1></div></section><section class="section"><div class="container split"><div><h2>Get in touch</h2><p style="margin:1rem 0"><strong>Le Sitara – The Heritage Courtyard Homestay</strong><br>Kanyakumari, Tamil Nadu, India</p><p>Mobile: <a href="tel:+918015357698">+91 8015357698</a><br>Landline: <a href="tel:04652324611">04652 324611</a><br>Email: <a href="mailto:hotellesitara@gmail.com">hotellesitara@gmail.com</a></p>
+<p style="margin-top:1.2rem;display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn btn-primary" href="tel:+918015357698">Call Now</a><a class="btn btn-outline" href="mailto:hotellesitara@gmail.com">Email Us</a><a class="btn btn-outline" target="_blank" rel="noopener" href="https://wa.me/918015357698?text=Hello%20Le%20Sitara%2C%20I%20would%20like%20to%20know%20more%20about%20your%20rooms%20and%20booking%20availability.">WhatsApp</a></p></div>
+<form class="form" id="contact-form">
+
+    <label>
+        Your Name
+        <input
+            type="text"
+            name="name"
+            placeholder="Enter your name"
+            required
+            autocomplete="name">
+    </label>
+
+    <label>
+        Email Address
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+            autocomplete="email">
+    </label>
+
+    <label>
+        Your Message
+        <textarea
+            name="message"
+            rows="5"
+            placeholder="How can we help you?"
+            required></textarea>
+    </label>
+
+    <button class="btn btn-primary" type="submit">
+        Send via WhatsApp →
+    </button>
+
+    <p class="form-note">
+        Your enquiry will be redirected to our WhatsApp.
+    </p>
+
+</form></div>
+<div class="container" style="margin-top:3rem"><iframe class="map" title="Kanyakumari map" loading="lazy" src="https://www.google.com/maps?q=Kanyakumari&output=embed"></iframe><p class="meta" style="margin-top:.5rem">Map shows Kanyakumari generally; the exact Le Sitara address will be added once provided.</p></div></section></main><footer class="site-footer" id="site-footer"></footer>
+<script src="js/main.js"></script><script src="js/main.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const form = document.getElementById("contact-form");
+
+    if (!form) return;
+
+    form.addEventListener("submit", function (e) {
+
+        e.preventDefault();
+
+        const name = form.elements["name"].value.trim();
+        const email = form.elements["email"].value.trim();
+        const message = form.elements["message"].value.trim();
+
+        const whatsappNumber = "918015357698";
+
+        const whatsappMessage =
+`Hello Le Sitara!
+
+New Website Enquiry
+
+Name: ${name}
+Email: ${email}
+
+Message:
+${message}
+
+Thank you.`;
+
+        const whatsappURL =
+            "https://wa.me/" + whatsappNumber +
+            "?text=" + encodeURIComponent(whatsappMessage);
+
+        window.location.href = whatsappURL;
+
+    });
+
+});
+</script>
+
+</body>
+</html>
