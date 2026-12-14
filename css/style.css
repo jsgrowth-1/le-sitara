@@ -1795,3 +1795,740 @@ h1, h2, h3 {
     }
 
 }
+/* =========================================
+   LE SITARA – HERITAGE ROOM SHOWCASE
+   Reference-inspired room layout
+========================================= */
+
+.rooms-section {
+    background: #fff;
+    padding: 55px 0 80px;
+}
+
+.rooms-section > .container > .lead {
+    margin-bottom: 40px;
+    color: #777;
+}
+
+/* Room Layout */
+
+.room-showcase {
+    display: flex;
+    flex-direction: column;
+}
+
+.room-showcase-item {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 48px;
+    align-items: center;
+    padding: 0 0 42px;
+    margin-bottom: 42px;
+    border-bottom: 1px solid #dedbd3;
+}
+
+/* Alternate Room Layout */
+
+.room-showcase-item:nth-child(even) .room-gallery {
+    order: 2;
+}
+
+.room-showcase-item:nth-child(even) .room-information {
+    order: 1;
+}
+
+/* Gallery */
+
+.room-main-image {
+    width: 100%;
+    aspect-ratio: 1.44 / 1;
+    overflow: hidden;
+    background: #eee;
+}
+
+.room-main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.room-main-image:hover img {
+    transform: scale(1.03);
+}
+
+/* Thumbnails */
+
+.room-thumbnails {
+    display: flex;
+    gap: 10px;
+    margin-top: 9px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    padding-bottom: 5px;
+}
+
+.room-thumb {
+    flex: 0 0 86px;
+    height: 60px;
+    padding: 0;
+    border: 2px solid transparent;
+    background: transparent;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.room-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .75;
+    transition: .3s ease;
+}
+
+.room-thumb:hover img,
+.room-thumb.active img {
+    opacity: 1;
+}
+
+.room-thumb.active {
+    border-color: var(--gold);
+}
+
+/* Room Information */
+
+.room-information h2 {
+    font-family: var(--serif);
+    font-size: clamp(27px, 3vw, 37px);
+    font-weight: 400;
+    color: #25231f;
+    margin-bottom: 10px;
+}
+
+.room-description {
+    color: #858078;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+/* Room Features */
+
+.room-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px 24px;
+    margin-bottom: 25px;
+}
+
+.room-features .feature {
+    border-left: 2px solid var(--gold);
+    padding: 2px 0 2px 12px;
+}
+
+.room-features .feature span {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.room-features .feature p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* WhatsApp Button */
+
+.room-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #218b55;
+    color: #fff;
+    padding: 15px 24px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 2px;
+    transition: .3s ease;
+}
+
+.room-whatsapp:hover {
+    background: #176d40;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .room-showcase-item {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .rooms-section {
+        padding: 35px 0 50px;
+    }
+
+    .room-showcase-item {
+        grid-template-columns: 1fr;
+        gap: 23px;
+        margin-bottom: 30px;
+        padding-bottom: 30px;
+    }
+
+    .room-showcase-item:nth-child(even) .room-gallery,
+    .room-showcase-item:nth-child(even) .room-information {
+        order: initial;
+    }
+
+    .room-main-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    .room-information h2 {
+        font-size: 29px;
+    }
+
+    .room-features {
+        gap: 16px 12px;
+    }
+
+    .room-thumb {
+        flex-basis: 75px;
+        height: 55px;
+    }
+
+    .room-whatsapp {
+        width: 100%;
+    }
+
+}
+/* =========================================
+   LE SITARA - ROOMS MOBILE RESPONSIVE
+========================================= */
+
+/* Tablet and Mobile */
+
+@media (max-width: 768px) {
+
+    /* Main Section */
+
+    .rooms-section {
+        padding: 30px 0 50px;
+        background: #fff;
+    }
+
+    .rooms-section .container {
+        width: 92%;
+    }
+
+    .rooms-section > .container > .lead {
+        font-size: 13px;
+        line-height: 1.8;
+        margin-bottom: 28px;
+    }
+
+
+    /* Room Layout */
+
+    .room-showcase-item {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        padding-bottom: 30px;
+        margin-bottom: 30px;
+
+        border-bottom: 1px solid #e5e0d7;
+    }
+
+    /* Reset Alternating Desktop Layout */
+
+    .room-showcase-item:nth-child(even) .room-gallery,
+    .room-showcase-item:nth-child(even) .room-information {
+        order: initial;
+    }
+
+
+    /* Main Room Image */
+
+    .room-gallery {
+        width: 100%;
+        min-width: 0;
+        gap: 8px;
+    }
+
+    .room-main-image {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    .room-main-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+
+    /* Thumbnail Gallery */
+
+    .room-thumbnails {
+        display: flex;
+        gap: 8px;
+
+        width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        padding: 3px 2px 8px;
+
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+
+        scrollbar-width: thin;
+        scrollbar-color: #c5a46d #eee;
+    }
+
+    .room-thumb {
+        flex: 0 0 76px;
+        width: 76px;
+        height: 58px;
+
+        border-radius: 4px;
+        overflow: hidden;
+
+        scroll-snap-align: start;
+    }
+
+    .room-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .room-thumb.active {
+        border: 2px solid #c5a46d;
+    }
+
+
+    /* Room Information */
+
+    .room-information {
+        width: 100%;
+    }
+
+    .room-information h2 {
+        font-size: 27px;
+        line-height: 1.25;
+
+        margin-bottom: 8px;
+
+        color: #244b36;
+    }
+
+    .room-description {
+        font-size: 13px;
+        line-height: 1.8;
+
+        color: #777;
+
+        margin-bottom: 20px;
+    }
+
+
+    /* Room Features */
+
+    .room-features {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 16px 12px;
+
+        margin-bottom: 24px;
+    }
+
+    .room-features .feature {
+        border-left: 2px solid #c5a46d;
+
+        padding: 5px 0 5px 11px;
+
+        min-width: 0;
+    }
+
+    .room-features .feature span {
+        font-size: 11px;
+        font-weight: 700;
+
+        color: #777;
+
+        margin-bottom: 5px;
+    }
+
+    .room-features .feature p {
+        font-size: 12px;
+        line-height: 1.6;
+
+        color: #333;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    /* WhatsApp Button */
+
+    .room-whatsapp {
+        width: 100%;
+
+        min-height: 48px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        padding: 13px 15px;
+
+        font-size: 13px;
+        font-weight: 700;
+
+        border-radius: 4px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE DEVICES
+========================================= */
+
+@media (max-width: 480px) {
+
+    .room-showcase-item {
+        gap: 17px;
+        margin-bottom: 25px;
+        padding-bottom: 25px;
+    }
+
+    .room-main-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    .room-information h2 {
+        font-size: 25px;
+    }
+
+    .room-description {
+        font-size: 12px;
+    }
+
+    .room-thumb {
+        flex: 0 0 68px;
+        width: 68px;
+        height: 52px;
+    }
+
+    .room-features {
+        gap: 14px 10px;
+    }
+
+    .room-features .feature p {
+        font-size: 11px;
+    }
+
+    .room-features .feature span {
+        font-size: 10px;
+    }
+
+}
+
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .room-information h2 {
+        font-size: 23px;
+    }
+
+    .room-features {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px 8px;
+    }
+
+    .room-thumb {
+        flex-basis: 62px;
+        height: 48px;
+    }
+
+    .room-whatsapp {
+        font-size: 12px;
+    }
+
+}
+
+/* Full Screen Room Image */
+
+.room-lightbox {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.95);
+
+    z-index: 99999;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+}
+
+.room-lightbox.active {
+    display: flex;
+}
+
+.room-lightbox img {
+    max-width: 95%;
+    max-height: 90vh;
+
+    object-fit: contain;
+
+    border-radius: 4px;
+}
+
+.lightbox-close {
+    position: absolute;
+
+    top: 20px;
+    right: 30px;
+
+    background: transparent;
+    border: none;
+
+    color: white;
+
+    font-size: 42px;
+    cursor: pointer;
+}
+
+.lightbox-close:hover {
+    color: #c5a46d;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .room-lightbox {
+        padding: 12px;
+    }
+
+    .room-lightbox img {
+        max-width: 100%;
+        max-height: 80vh;
+    }
+
+    .lightbox-close {
+        top: 10px;
+        right: 18px;
+        font-size: 36px;
+    }
+
+}
+/* =========================================
+   LE SITARA - MOBILE RESPONSIVE DESIGN
+========================================= */
+
+/* Prevent horizontal overflow */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+
+    .room-details-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 25px;
+    }
+
+    .gallery-main {
+        height: 380px;
+    }
+
+    .gallery-thumbnails {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    .gallery-thumb {
+        height: 85px;
+    }
+
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    /* Main room section */
+    .room-details-wrapper {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 22px;
+        padding: 15px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    /* Room gallery */
+    .room-gallery {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .gallery-main {
+        width: 100%;
+        height: 260px;
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .gallery-main img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Gallery thumbnails */
+    .gallery-thumbnails {
+        display: flex;
+        gap: 8px;
+        width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding-bottom: 8px;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .gallery-thumb {
+        flex: 0 0 75px;
+        width: 75px;
+        height: 65px;
+        border-radius: 7px;
+        overflow: hidden;
+    }
+
+    .gallery-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Room information */
+    .room-info {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .room-info h1 {
+        font-size: 27px;
+        line-height: 1.3;
+        margin-bottom: 12px;
+    }
+
+    .room-info .lead {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .room-info-details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .room-price {
+        margin: 18px 0;
+    }
+
+    /* Booking button */
+    .room-info .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+        padding: 14px 20px;
+    }
+
+    /* General spacing */
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    /* Avoid oversized elements */
+    section {
+        max-width: 100%;
+    }
+
+}
+
+
+/* Small mobile screens */
+@media (max-width: 380px) {
+
+    .gallery-main {
+        height: 220px;
+    }
+
+    .room-info h1 {
+        font-size: 24px;
+    }
+
+    .gallery-thumb {
+        flex-basis: 65px;
+        width: 65px;
+        height: 58px;
+    }
+
+}
