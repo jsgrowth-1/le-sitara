@@ -4,5 +4,29 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css"></head>
 <body><header class="site-header solid" id="site-header"></header><main>
-<section class="page-hero"><div class="container"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / Our Rooms</nav><h1>Our Rooms</h1></div></section><section class="section"><div class="container"><p class="lead">Rates and live availability are managed by our team. Send an enquiry and we will confirm.</p><div class="grid" id="room-list"></div></div></section></main><footer class="site-footer" id="site-footer"></footer>
+<section class="page-hero"><div class="container"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / Our Rooms</nav><h1>Our Rooms</h1></div></section><section class="section rooms-section">
+    <div class="container">
+
+        <p class="lead">
+            Discover our thoughtfully designed heritage rooms,
+            offering comfort, warmth and a memorable stay.
+        </p>
+
+        <div class="room-showcase" id="room-list"></div>
+
+    </div>
+</section></main><footer class="site-footer" id="site-footer"></footer>
+	<!-- Room Image Lightbox -->
+<div id="roomLightbox" class="room-lightbox"
+     onclick="closeRoomLightbox()">
+
+    <button class="lightbox-close"
+            onclick="closeRoomLightbox()">
+        &times;
+    </button>
+
+    <img id="lightboxImage" src="" alt="Room Preview"
+         onclick="event.stopPropagation()">
+
+</div>
 <script src="js/main.js"></script><script src="js/rooms.js"></script></body></html>
