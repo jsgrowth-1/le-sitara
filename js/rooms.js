@@ -1,12 +1,12 @@
 const ROOMS = [
 {
     id: 'triple',
-    name: 'Heritage Triple Room',
-    desc: 'Room for three, with a king bed plus a single.',
-    beds: '1 king + 1 single bed',
+    name: 'Heritage triple suite',
+    desc: 'Room for three, with a queen bed plus a single.',
+    beds: '1 queen size + 1 single bed',
     guests: '3 guests',
     bathroom: '1 private bathroom',
-    included: 'AC, TV, Wi-Fi, breakfast',
+    included: 'AC, TV, Wi-Fi,  paid breakfast ',
 
     images: [
         'assets/images/rooms/triple-1.jpg',
@@ -20,12 +20,12 @@ const ROOMS = [
 
 {
     id: 'four',
-    name: 'Heritage Quad Room',
-    desc: 'Two king beds and a sofa, made for families of four.',
-    beds: '2 king beds',
+    name: 'Heritage quad suite',
+    desc: ': 2 queen size beds and a sofa, made for families of four.',
+    beds: '2 Queen beds',
     guests: '4 guests',
     bathroom: '1 private bathroom',
-    included: 'AC, TV, Wi-Fi, breakfast',
+    included: 'AC, TV, Wi-Fi,  paid breakfast ',
 
     images: [
         'assets/images/rooms/four-11.png',
@@ -39,11 +39,11 @@ const ROOMS = [
 {
     id: 'suite',
     name: 'Heritage Suite Room',
-    desc: 'A king room with space for a child, extra mattress on request.',
-    beds: '1 kingbed',
+    desc: 'A Queen room with space for a child, .',
+    beds: '1 QUEEN bed',
     guests: '2 aduld +1 Child',
     bathroom: 'Private bathroom',
-    included: 'AC, TV, Wi-Fi, breakfast',
+    included: 'AC, TV, Wi-Fi,  paid breakfast ',
 
     images: [
         'assets/images/rooms/suite-1.jpg',
@@ -55,9 +55,9 @@ const ROOMS = [
 
 {
     id: 'floor',
-    name: 'Heritage Quard Rooms with Balcony',
+    name: ' heritage family room with balcony',
     desc: 'Our largest room, with its own balcony and private terrace.',
-    beds: '2 king + 2 single beds',
+    beds: ' 2 queen and 2 Single',
     guests: '6 guests',
     bathroom: 'Private bathroom',
     included: 'AC, TV, Wi-Fi',
@@ -78,7 +78,7 @@ const ROOMS = [
     beds: '4 double beds (2 per room)',
     guests: 'Up to 8 guests',
     bathroom: '2 private bathrooms',
-    included: 'AC, TV, Wi-Fi',
+    included: 'AC, TV, Wi-Fi,  paid breakfast ',
 
     images: [
         'assets/images/rooms/inter-1.jpg',
@@ -96,7 +96,7 @@ const ROOMS = [
     beds: '1 double bed',
     guests: '2 guests',
     bathroom: '1 private bathroom',
-    included: 'AC, Wi-Fi',
+    included: 'AC,tv, Wi-Fi, paid breakfast ',
 
     images: [
         'assets/images/rooms/tiny-1.png',
